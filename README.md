@@ -12,14 +12,14 @@
 ## Установка
 
 ### В приложении Claude (claude.ai или десктоп)
-1. Скачайте `ru-business-coo.zip` из раздела Releases (или соберите архив из папки `ru-business-coo`).
+1. Скачайте архив [ru-business-coo.zip](https://github.com/andrewproducer707/ru-business-coo/raw/main/ru-business-coo.zip).
 2. Claude → Настройки → Возможности → Скиллы → «Загрузить скилл», выберите архив.
 3. Включите переключатель у скилла.
 
 ### В Claude Code
 ```bash
-git clone https://github.com/<аккаунт>/<репозиторий>.git
-cp -r <репозиторий>/ru-business-coo ~/.claude/skills/
+git clone https://github.com/andrewproducer707/ru-business-coo.git
+cp -r ru-business-coo/ru-business-coo ~/.claude/skills/
 ```
 Перезапустите Claude Code.
 
